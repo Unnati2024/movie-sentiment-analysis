@@ -4,6 +4,8 @@ __pycache__/
 models/
 outputs/
 
+data/IMDB Dataset.csv
+
 venv/
 .venv/
 
